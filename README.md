@@ -25,6 +25,15 @@ A simple, responsive task management application built with HTML, CSS, and JavaS
 - Git and GitHub
 - Vercel
 
+## Live Demo
+
+Try the application here:
+
+https://javascript-task-manager-olive.vercel.app/
+
+## GitHub Repository
+
+https://github.com/Vigz1/javascript-task-manager
 ## How to Use
 
 1. Open the application in your browser.
